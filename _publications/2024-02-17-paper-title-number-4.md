@@ -1,7 +1,7 @@
 ---
 title: "Learning Stochastic Rainbow Networks"
 collection: publications
-category: conferences
+category: workshops
 permalink: /publication/learning-srns
 date: 2024-10-09
 venue: 'NeurIPS Sci4DL Workshop'
