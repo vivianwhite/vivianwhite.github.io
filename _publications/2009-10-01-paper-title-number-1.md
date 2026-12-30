@@ -1,7 +1,7 @@
 ---
 title: "Learning and Aligning Structured Random Feature Networks"
 collection: publications
-category: conferences
+category: workshops
 permalink: /publication/learning-aligning-srfs
 date: 2024-03-02
 venue: 'ICLR Re-Align Workshop'
