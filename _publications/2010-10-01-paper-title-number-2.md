@@ -1,14 +1,11 @@
 ---
-title: "Paper Title Number 2"
+title: "Green TTA: Benchmarking the Energy Consumption of Test-Time Adaptation"
 collection: publications
-category: manuscripts
-permalink: /publication/2010-10-01-paper-title-number-2
-excerpt: 'This paper is about the number 2. The number 3 is left for future work.'
-date: 2010-10-01
-venue: 'Journal 1'
-slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
-paperurl: 'http://academicpages.github.io/files/paper2.pdf'
-citation: 'Your Name, You. (2010). &quot;Paper Title Number 2.&quot; <i>Journal 1</i>. 1(2).'
+category: preprints
+permalink: /publication/green-tta
+excerpt: 'Test-time adaptation (TTA) mitigates performance loss under distribution shift by updating models on unlabeled data during inference. Since the adaptation update is computed on every input, TTA's energy cost quickly accumulates, yet remains largely unmeasured. While efficiency is generally measured via latency, we argue that energy is a key additional metric: it is universally comparable across hardware and directly convertible to carbon emissions and the financial cost of deployment. We present, to our knowledge, the first systematic GPU energy benchmark of TTA, covering eight methods and six architectures on ImageNet-C. We find that ETA/EATA (2022) and Tent (2021) are optimal along the energy-accuracy Pareto frontiers, beating more recent methods. Component-level energy breakdowns show that forward and backward passes account for the majority of per-batch energy, but gradient-free methods such as FOA incur extra energy costs. Our benchmark highlights room for improvement in energy-efficient TTA. We also introduce an energy-bounded evaluation where a fixed energy budget determines how often a method can adapt, which can change the ranking of TTA methods. By shedding light on TTA's energy costs, we aim to inspire efficient adaptation strategies without sacrificing accuracy. Our open-source benchmark code is included at \href{https://github.com/vivianwhite/green-tta}{https://github.com/vivianwhite/green-tta}.'
+date: 2026-12-30
+venue: ''
+paperurl: 'http://vivianwhite.github.io/files/green-tta-preprint.pdf'
+citation: 'Vivian White, Michika Hiratsuka, and Evan Shelhamer. (2026). &quot;Green TTA: Benchmarking the Energy Consumption of Test-Time Adaptation.&quot; <i>Preprint</i>.'
 ---
-
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
